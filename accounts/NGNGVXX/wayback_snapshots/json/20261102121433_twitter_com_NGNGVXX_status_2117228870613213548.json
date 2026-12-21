@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2363856960",
+    "conversation_id": "2117226200661942639",
+    "created_at": "2026-11-02T12:14:33.000Z",
+    "display_text_range": [
+      26,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:14:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117228870613213548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1228413949588074496",
+          "start": 0,
+          "username": "S1lverLam6"
+        },
+        {
+          "end": 25,
+          "id": "2075313475900092416",
+          "start": 12,
+          "username": "sherlockzioo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117228870613213548",
+    "in_reply_to_user_id": "1228413949588074496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117228229585232355",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@S1lverLam6 @sherlockzioo 这个我认同。尤其是处于低谷期的时候拜读，很有帮助"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2363856960",
+        "conversation_id": "2117226200661942639",
+        "created_at": "2026-11-02T12:14:33.000Z",
+        "display_text_range": [
+          26,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:14:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117228870613213548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1228413949588074496",
+              "start": 0,
+              "username": "S1lverLam6"
+            },
+            {
+              "end": 25,
+              "id": "2075313475900092416",
+              "start": 12,
+              "username": "sherlockzioo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117228870613213548",
+        "in_reply_to_user_id": "1228413949588074496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117228229585232355",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@S1lverLam6 @sherlockzioo 这个我认同。尤其是处于低谷期的时候拜读，很有帮助"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1228413949588074496",
+        "conversation_id": "2117226200661942639",
+        "created_at": "2026-11-02T12:12:00.000Z",
+        "display_text_range": [
+          23,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:12:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117228229585232355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2075313475900092416",
+              "start": 0,
+              "username": "sherlockzioo"
+            },
+            {
+              "end": 22,
+              "id": "2363856960",
+              "start": 14,
+              "username": "NGNGVXX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117228229585232355",
+        "in_reply_to_user_id": "2075313475900092416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117226661511061752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sherlockzioo @NGNGVXX 推荐！很多跟政治无关 里面的内容很能提升人的执行力和认知 有很多普遍规律总结在里面了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-02-27T08:33:55.000Z",
+        "description": "硬币的第三面是自由，喜欢我可以给我打赏请我吃烧烤\nhttps://t.co/t8u2Ct34sp",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/NGNGVXX/status…",
+                "end": 48,
+                "expanded_url": "https://x.com/NGNGVXX/status/2068229448818987065",
+                "start": 25,
+                "url": "https://t.co/t8u2Ct34sp"
+              }
+            ]
+          }
+        },
+        "id": "2363856960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117228870613213548",
+        "name": "32号就恋爱",
+        "pinned_tweet_id": "2068229448818987065",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2363856960/1729052742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847229094007894016/Tl2z00uH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13770,
+          "following_count": 5,
+          "like_count": 1282,
+          "listed_count": 39,
+          "media_count": 179,
+          "tweet_count": 4077
+        },
+        "url": "",
+        "username": "NGNGVXX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-14T20:21:30.000Z",
+        "description": "欢迎光临^^",
+        "id": "1228413949588074496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117228229585232355",
+        "name": "抱走小羊",
+        "pinned_tweet_id": "2100637253496369516",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1228413949588074496/1768976919",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099912097501196288/EHUIamb3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 427,
+          "following_count": 167,
+          "like_count": 457,
+          "listed_count": 0,
+          "media_count": 708,
+          "tweet_count": 2038
+        },
+        "url": "",
+        "username": "S1lverLam6",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:19:07.000Z",
+        "description": "fuck you",
+        "id": "2075313475900092416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117227843948323316",
+        "name": "ieeeee",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075313475900092416/1783629632",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075411421576544256/hhTgYRv9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 25,
+          "like_count": 117,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 173
+        },
+        "url": "",
+        "username": "sherlockzioo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2363856960",
+    "conversation_id": "2126645484945354773",
+    "created_at": "2026-11-29T13:22:14.000Z",
+    "display_text_range": [
+      13,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:22:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127030377525268787"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1762697714645782528",
+          "start": 0,
+          "username": "shzy1139926"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127030377525268787",
+    "in_reply_to_user_id": "1762697714645782528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126968805373214762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shzy1139926 这让我想起有网友分享说有一次和领导说来月经不方便的事情，领导问她能不能先忍一忍不要来月经😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2363856960",
+        "conversation_id": "2126645484945354773",
+        "created_at": "2026-11-29T13:22:14.000Z",
+        "display_text_range": [
+          13,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:22:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127030377525268787"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1762697714645782528",
+              "start": 0,
+              "username": "shzy1139926"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127030377525268787",
+        "in_reply_to_user_id": "1762697714645782528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126968805373214762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shzy1139926 这让我想起有网友分享说有一次和领导说来月经不方便的事情，领导问她能不能先忍一忍不要来月经😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1762697714645782528",
+        "conversation_id": "2126645484945354773",
+        "created_at": "2026-11-29T09:17:35.000Z",
+        "display_text_range": [
+          9,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126968805373214762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2363856960",
+              "start": 0,
+              "username": "NGNGVXX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126968805373214762",
+        "in_reply_to_user_id": "2363856960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3818,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126645484945354773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NGNGVXX 如果吐血成为每个月都来的话，感觉会请不下来假了，总感觉他们会让我擦一下然后漱漱口继续工作 ꒦ິ^꒦ິ。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-02-27T08:33:55.000Z",
+        "description": "硬币的第三面是自由，喜欢我可以给我打赏请我吃烧烤\nhttps://t.co/t8u2Ct34sp",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/NGNGVXX/status…",
+                "end": 48,
+                "expanded_url": "https://x.com/NGNGVXX/status/2068229448818987065",
+                "start": 25,
+                "url": "https://t.co/t8u2Ct34sp"
+              }
+            ]
+          }
+        },
+        "id": "2363856960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127030377525268787",
+        "name": "32号就恋爱",
+        "pinned_tweet_id": "2068229448818987065",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2363856960/1729052742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847229094007894016/Tl2z00uH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14191,
+          "following_count": 5,
+          "like_count": 1316,
+          "listed_count": 40,
+          "media_count": 189,
+          "tweet_count": 4280
+        },
+        "url": "",
+        "username": "NGNGVXX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-28T04:34:33.000Z",
+        "description": "不可爱的幼稚“小孩”",
+        "id": "1762697714645782528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126984914725953924",
+        "name": "北宇🐠",
+        "pinned_tweet_id": "2120554699128750168",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917651752180146176/yVa14R6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 35,
+          "like_count": 779,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 272
+        },
+        "url": "",
+        "username": "shzy1139926",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

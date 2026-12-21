@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2363856960",
+    "conversation_id": "2125844838218342494",
+    "created_at": "2026-11-29T12:36:14.000Z",
+    "display_text_range": [
+      10,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T13:36:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127018797773308097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1073853242558148608",
+          "start": 0,
+          "username": "Aves0001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127018797773308097",
+    "in_reply_to_user_id": "1073853242558148608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126908165715571003",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aves0001 你有抑郁症惊恐症发作的经验吗？我有。就和节目中的厉娜情况一样。发作的时候周围的人身边的人都冷眼旁观甚至嘲笑我“神经病”，虽然并不是每一位抑郁症惊恐症发作都是一样的情况，但是这不应该被视为嘲笑谩骂被说是神经病的原由！！！！！！！！！！！！！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2363856960",
+        "conversation_id": "2125844838218342494",
+        "created_at": "2026-11-29T12:36:14.000Z",
+        "display_text_range": [
+          10,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:36:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127018797773308097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1073853242558148608",
+              "start": 0,
+              "username": "Aves0001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127018797773308097",
+        "in_reply_to_user_id": "1073853242558148608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126908165715571003",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aves0001 你有抑郁症惊恐症发作的经验吗？我有。就和节目中的厉娜情况一样。发作的时候周围的人身边的人都冷眼旁观甚至嘲笑我“神经病”，虽然并不是每一位抑郁症惊恐症发作都是一样的情况，但是这不应该被视为嘲笑谩骂被说是神经病的原由！！！！！！！！！！！！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1073853242558148608",
+        "conversation_id": "2125844838218342494",
+        "created_at": "2026-11-29T05:16:37.000Z",
+        "display_text_range": [
+          9,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:16:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126908165715571003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2363856960",
+              "start": 0,
+              "username": "NGNGVXX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126908165715571003",
+        "in_reply_to_user_id": "2363856960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126904292036763720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NGNGVXX 首先这玩意到底是不是抑郁症惊恐症发作断言的依据是? 其次就算是 那么发作的原因是? 抛开原因谈结果是不是有点扯了🙄 事件需要完整可追溯 才有探讨性 只聊结果会不会太扯了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-02-27T08:33:55.000Z",
+        "description": "硬币的第三面是自由，喜欢我可以给我打赏请我吃烧烤\nhttps://t.co/t8u2Ct34sp",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/NGNGVXX/status…",
+                "end": 48,
+                "expanded_url": "https://x.com/NGNGVXX/status/2068229448818987065",
+                "start": 25,
+                "url": "https://t.co/t8u2Ct34sp"
+              }
+            ]
+          }
+        },
+        "id": "2363856960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127018797773308097",
+        "name": "32号就恋爱",
+        "pinned_tweet_id": "2068229448818987065",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2363856960/1729052742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847229094007894016/Tl2z00uH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14190,
+          "following_count": 5,
+          "like_count": 1316,
+          "listed_count": 40,
+          "media_count": 189,
+          "tweet_count": 4276
+        },
+        "url": "",
+        "username": "NGNGVXX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-15T08:12:19.000Z",
+        "description": "",
+        "id": "1073853242558148608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126908165715571003",
+        "name": "Aves",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122536120580034560/PFMQip9n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 7,
+          "like_count": 1681,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 952
+        },
+        "url": "",
+        "username": "Aves0001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

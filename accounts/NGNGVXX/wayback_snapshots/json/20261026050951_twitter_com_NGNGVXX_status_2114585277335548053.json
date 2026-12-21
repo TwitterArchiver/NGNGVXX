@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2363856960",
+    "conversation_id": "2113907222199906603",
+    "created_at": "2026-10-26T05:09:51.000Z",
+    "display_text_range": [
+      26,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T06:09:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114585277335548053"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2012452975977832448",
+          "start": 0,
+          "username": "lanyangyang310"
+        },
+        {
+          "end": 25,
+          "id": "2080216771349315584",
+          "start": 16,
+          "username": "chuu_est"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114585277335548053",
+    "in_reply_to_user_id": "2012452975977832448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114189222488010799",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lanyangyang310 @chuu_est 原来你知道你自己在犯贱的呀，好棒啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2363856960",
+        "conversation_id": "2113907222199906603",
+        "created_at": "2026-10-26T05:09:51.000Z",
+        "display_text_range": [
+          26,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114585277335548053"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2012452975977832448",
+              "start": 0,
+              "username": "lanyangyang310"
+            },
+            {
+              "end": 25,
+              "id": "2080216771349315584",
+              "start": 16,
+              "username": "chuu_est"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114585277335548053",
+        "in_reply_to_user_id": "2012452975977832448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114189222488010799",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lanyangyang310 @chuu_est 原来你知道你自己在犯贱的呀，好棒啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2012452975977832448",
+        "conversation_id": "2113907222199906603",
+        "created_at": "2026-10-25T02:56:05.000Z",
+        "display_text_range": [
+          19,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:56:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114189222488010799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2363856960",
+              "start": 0,
+              "username": "NGNGVXX"
+            },
+            {
+              "end": 18,
+              "id": "2080216771349315584",
+              "start": 9,
+              "username": "chuu_est"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114189222488010799",
+        "in_reply_to_user_id": "2363856960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114137156822475098",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NGNGVXX @chuu_est 你这不就是在犯贱吗🤣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-02-27T08:33:55.000Z",
+        "description": "硬币的第三面是自由，喜欢我可以给我打赏请我吃烧烤\nhttps://t.co/t8u2Ct34sp",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/NGNGVXX/status…",
+                "end": 48,
+                "expanded_url": "https://x.com/NGNGVXX/status/2068229448818987065",
+                "start": 25,
+                "url": "https://t.co/t8u2Ct34sp"
+              }
+            ]
+          }
+        },
+        "id": "2363856960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114585277335548053",
+        "name": "32号就恋爱",
+        "pinned_tweet_id": "2068229448818987065",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2363856960/1729052742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847229094007894016/Tl2z00uH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13184,
+          "following_count": 5,
+          "like_count": 1281,
+          "listed_count": 38,
+          "media_count": 177,
+          "tweet_count": 4018
+        },
+        "url": "",
+        "username": "NGNGVXX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-17T09:12:54.000Z",
+        "description": "懒羊羊",
+        "id": "2012452975977832448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114189222488010799",
+        "name": "羊羊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012452975977832448/1768641327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083959442173816832/fqRhb5wB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 10,
+          "like_count": 14,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "lanyangyang310",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-23T09:03:12.000Z",
+        "description": "",
+        "id": "2080216771349315584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114544435132276855",
+        "name": "Minnie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080216771349315584/1792169748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080217616002469888/UcP1Y5ng_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 11,
+          "like_count": 307,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 167
+        },
+        "url": "",
+        "username": "chuu_est",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
